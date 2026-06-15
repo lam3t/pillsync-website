@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Bảo mật - PillSync</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            color: #00796b;
+            border-bottom: 2px solid #e0f2f1;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #004d40;
+            margin-top: 25px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #555;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .footer {
+            margin-top: 40px;
+            border-top: 1px solid #eeeeee;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 13px;
+            color: #888;
+        }
+        .lang-switch {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            background: #e0f2f1;
+            color: #004d40;
+            border: none;
+            padding: 5px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        .lang-btn:hover {
+            background: #b2dfdb;
+        }
+        .en-section {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button class="lang-btn" onclick="switchLang('vi')">Tiếng Việt</button>
+        <button class="lang-btn" onclick="switchLang('en')">English</button>
+    </div>
+
+    <!-- VIETNAMESE SECTION -->
+    <div id="vi-content" class="vi-section">
+        <h1>Chính sách Bảo mật - PillSync</h1>
+        <p>Cập nhật lần cuối: 15 tháng 6, 2026</p>
+        
+        <p>Ứng dụng <strong>PillSync</strong> cam kết bảo vệ quyền riêng tư của bạn. Chính sách này giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin khi bạn sử dụng ứng dụng di động PillSync.</p>
+
+        <h2>1. Thu thập và Sử dụng Thông tin</h2>
+        <p>Chúng tôi không thu thập trực tiếp bất kỳ thông tin nhận dạng cá nhân nào (như tên, địa chỉ email, số điện thoại). Tuy nhiên, ứng dụng sử dụng các dịch vụ bên thứ ba có thể thu thập thông tin để nhận diện thiết bị của bạn nhằm phục vụ cho mục đích đồng bộ đám mây và quảng cáo:</p>
+        <ul>
+            <li><strong>Đăng nhập ẩn danh (Firebase Authentication):</strong> Tạo một ID ngẫu nhiên ẩn danh trên thiết bị của bạn để lưu lịch trình uống thuốc lên đám mây bảo mật, giúp bạn khôi phục dữ liệu khi đổi thiết bị.</li>
+            <li><strong>Google AdMob:</strong> Sử dụng Advertising ID (ID quảng cáo) để hiển thị quảng cáo phù hợp và theo dõi hiệu suất quảng cáo.</li>
+            <li><strong>Firebase Analytics & Crashlytics:</strong> Thu thập dữ liệu thống kê sử dụng ẩn danh và báo cáo lỗi ứng dụng để cải thiện hiệu năng sản phẩm.</li>
+        </ul>
+
+        <h2>2. Quyền xóa dữ liệu của người dùng</h2>
+        <p>Do chúng tôi sử dụng cơ chế đăng nhập ẩn danh, bạn hoàn toàn có thể yêu cầu xóa toàn bộ dữ liệu lịch trình thuốc đã lưu trên hệ thống đám mây bằng cách:</p>
+        <ul>
+            <li>Xóa bộ nhớ ứng dụng (Clear Cache/Data) trong phần Cài đặt của điện thoại Android.</li>
+            <li>Hoặc gỡ cài đặt ứng dụng. Toàn bộ dữ liệu liên kết với ID ẩn danh của bạn sẽ tự động ngừng hoạt động hoặc bị xóa khỏi cơ sở dữ liệu.</li>
+        </ul>
+
+        <h2>3. Bảo mật thông tin</h2>
+        <p>Tất cả dữ liệu được truyền tải giữa ứng dụng và máy chủ dịch vụ của Google đều được mã hóa bằng giao thức HTTPS/TLS bảo mật cao để đảm bảo an toàn tối đa cho dữ liệu sức khỏe của bạn.</p>
+
+        <h2>4. Thay đổi Chính sách bảo mật</h2>
+        <p>Chúng tôi có thể cập nhật chính sách bảo mật này theo thời gian. Bạn nên thường xuyên kiểm tra trang này để cập nhật những thay đổi mới nhất.</p>
+
+        <h2>5. Liên hệ</h2>
+        <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách Bảo mật này, vui lòng liên hệ với chúng tôi qua email hỗ trợ của nhà phát triển.</p>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <div id="en-content" class="en-section">
+        <h1>Privacy Policy - PillSync</h1>
+        <p>Last updated: June 15, 2026</p>
+        
+        <p>The <strong>PillSync</strong> application is committed to protecting your privacy. This policy explains how we collect, use, and safeguard information when you use the PillSync mobile application.</p>
+
+        <h2>1. Information Collection and Use</h2>
+        <p>We do not directly collect any personally identifiable information (such as name, email address, or phone number). However, the app utilizes third-party services that may collect information used to identify your device for cloud synchronization and advertising purposes:</p>
+        <ul>
+            <li><strong>Anonymous Authentication (Firebase):</strong> Creates a secure, anonymous user ID on your device to sync your medication schedules to our database, enabling data recovery upon reinstalling.</li>
+            <li><strong>Google AdMob:</strong> Uses the Device Advertising ID to serve personalized ads and monitor ad performance.</li>
+            <li><strong>Firebase Analytics & Crashlytics:</strong> Collects anonymous usage statistics and crash logs to help improve application performance and stability.</li>
+        </ul>
+
+        <h2>2. Data Deletion Rights</h2>
+        <p>Since the application uses anonymous authentication, you can request the deletion of all your synced medication data by:</p>
+        <ul>
+            <li>Clearing the app's cache and storage in your Android device Settings.</li>
+            <li>Or simply uninstalling the application. All database records linked to your anonymous ID will be permanently dissociated or deleted.</li>
+        </ul>
+
+        <h2>3. Data Security</h2>
+        <p>All data transmitted between the application and Google server services is encrypted using HTTPS/TLS protocols to ensure maximum security for your health logs.</p>
+
+        <h2>4. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact us via our developer support email.</p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 PillSync App. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function switchLang(lang) {
+        if (lang === 'vi') {
+            document.getElementById('vi-content').style.display = 'block';
+            document.getElementById('en-content').style.display = 'none';
+        } else {
+            document.getElementById('vi-content').style.display = 'none';
+            document.getElementById('en-content').style.display = 'block';
+        }
+    }
+</script>
+</body>
+</html>
